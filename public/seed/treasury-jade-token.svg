@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="财资云玉符核心道具概念">
+  <defs>
+    <radialGradient id="b"><stop offset="0" stop-color="#2e9dcc" stop-opacity=".35"/><stop offset="1" stop-color="#06121c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="j" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff9e8"/><stop offset=".45" stop-color="#d7e7da"/><stop offset="1" stop-color="#73a8ac"/></linearGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="900" height="900" fill="#071017"/>
+  <circle cx="450" cy="450" r="330" fill="url(#b)"/>
+  <g transform="rotate(8 450 450)">
+    <path d="M450 110 590 195 760 450 590 705 450 790 310 705 140 450 310 195Z" fill="#7ac4de" opacity=".18" filter="url(#g)"/>
+    <path d="M450 120 580 200 735 450 580 700 450 780 320 700 165 450 320 200Z" fill="url(#j)" stroke="#f2d28c" stroke-width="10"/>
+    <path d="M450 190 540 245 660 450 540 655 450 710 360 655 240 450 360 245Z" fill="none" stroke="#2d6972" stroke-width="6" opacity=".65"/>
+    <text x="450" y="420" text-anchor="middle" fill="#143b44" font-family="STKaiti, Songti SC, serif" font-size="112" font-weight="700">财资云</text>
+    <text x="450" y="510" text-anchor="middle" fill="#37646b" font-family="Arial, sans-serif" font-size="30" letter-spacing="12">一符统账</text>
+  </g>
+  <g fill="none" stroke="#efc46e" stroke-width="5" opacity=".8">
+    <path d="M90 450H210M690 450H810"/>
+    <path d="M450 90V210M450 690V810"/>
+  </g>
+</svg>

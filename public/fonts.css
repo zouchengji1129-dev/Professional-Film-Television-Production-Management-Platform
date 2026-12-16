@@ -1,0 +1,34 @@
+/* Global OPPO Sans override. The supplied font is a Regular face, so the
+   browser synthesizes a bold face while every text element uses it. */
+@font-face {
+  font-family: "OPPO Sans 4.0";
+  src: url("/fonts/OPPO-Sans-4.0.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --font-sans: "OPPO Sans 4.0", sans-serif;
+  --font-serif: "OPPO Sans 4.0", sans-serif;
+  --font-mono: "OPPO Sans 4.0", sans-serif;
+  --font-display: "OPPO Sans 4.0", sans-serif;
+  --font-body: "OPPO Sans 4.0", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  font-family: "OPPO Sans 4.0", sans-serif !important;
+  font-weight: 700 !important;
+}
+
+html,
+body,
+button,
+input,
+select,
+textarea {
+  font-family: "OPPO Sans 4.0", sans-serif !important;
+  font-weight: 700 !important;
+}

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#101719" />
+  <title>登录 · 影视专业制作管理</title>
+  <link rel="stylesheet" href="/login.css" />
+  <link rel="stylesheet" href="/fonts.css?v=20261203-oppo-sans" />
+</head>
+<body>
+  <div class="auth-shell">
+    <aside class="auth-visual">
+      <div class="auth-brand">
+        <span class="auth-logo">∞</span>
+        <div><strong>影视专业制作管理</strong><small>FILM PRODUCTION MANAGEMENT</small></div>
+      </div>
+
+      <div class="auth-visual-copy">
+        <span class="auth-eyebrow">PRIVATE LOCAL WORKSPACE</span>
+        <h1>把剧本、拍摄、剪辑和排期，<br /><em>放进同一套专业流程。</em></h1>
+        <p>项目、剧集、人物资产、提示词、影调、热点、排期和消耗表集中管理。登录后才能访问局域网中的影视制作工作区。</p>
+      </div>
+
+      <div class="auth-visual-cards" aria-hidden="true">
+        <div class="auth-mini-card auth-mini-a"><span>01</span><strong>项目</strong><small>PROJECT</small></div>
+        <div class="auth-mini-card auth-mini-b"><span>02</span><strong>剧本</strong><small>SCRIPT</small></div>
+        <div class="auth-mini-card auth-mini-c"><span>03</span><strong>排期</strong><small>SCHEDULE</small></div>
+      </div>
+
+      <div class="auth-footnote">LOCAL NETWORK · AUTHENTICATED ACCESS</div>
+    </aside>
+
+    <main class="auth-main">
+      <div class="auth-card">
+        <div class="auth-tabs" role="tablist" aria-label="登录或注册">
+          <button class="auth-tab is-active" type="button" data-auth-tab="login" role="tab" aria-selected="true">登录</button>
+          <button class="auth-tab" type="button" data-auth-tab="register" role="tab" aria-selected="false">注册</button>
+        </div>
+
+        <section id="login-panel" class="auth-panel">
+          <div class="auth-panel-head">
+            <span class="auth-eyebrow">WELCOME BACK</span>
+            <h2>登录你的账号</h2>
+            <p>使用邮箱或用户名登录。管理员可以直接使用用户名登录。</p>
+          </div>
+          <form id="login-form" class="auth-form" autocomplete="on">
+            <label class="auth-field">
+              <span>邮箱或用户名</span>
+              <input name="identifier" type="text" required autocomplete="username" placeholder="输入邮箱或用户名" />
+            </label>
+            <label class="auth-field">
+              <span>密码</span>
+              <div class="auth-password"><input name="password" type="password" required autocomplete="current-password" placeholder="输入密码" /><button type="button" data-toggle-password>显示</button></div>
+            </label>
+            <div id="login-error" class="auth-error" hidden></div>
+            <button class="auth-submit" type="submit"><span>进入制作台</span><b>→</b></button>
+          </form>
+        </section>
+
+        <section id="register-panel" class="auth-panel" hidden>
+          <div class="auth-panel-head">
+            <span class="auth-eyebrow">CREATE ACCOUNT</span>
+            <h2>注册新账号</h2>
+            <p>注册时选择你的职业身份。管理组不开放注册，由 ZNee 管理员在用户管理中分配。</p>
+          </div>
+          <form id="register-form" class="auth-form" autocomplete="on">
+            <div class="auth-two-col">
+              <label class="auth-field">
+                <span>用户名</span>
+                <input name="username" type="text" required autocomplete="username" minlength="2" maxlength="30" placeholder="2–30 个字符" />
+              </label>
+              <label class="auth-field">
+                <span>邮箱</span>
+                <input name="email" type="email" required autocomplete="email" placeholder="you@example.com" />
+              </label>
+            </div>
+            <label class="auth-field">
+              <span>职业身份</span>
+              <select name="professionalRole" required>
+                <option value="">请选择身份</option>
+                <option value="producer">制片</option>
+                <option value="technology">技术组</option>
+                <option value="operations">运营组</option>
+                <option value="director">导演</option>
+                <option value="editor">剪辑</option>
+                <option value="gacha">抽卡</option>
+                <option value="art">美术</option>
+                <option value="shoot">拍摄</option>
+                <option value="screenwriter">编剧</option>
+              </select>
+            </label>
+            <div class="auth-two-col">
+              <label class="auth-field">
+                <span>密码</span>
+                <div class="auth-password"><input name="password" type="password" required autocomplete="new-password" minlength="8" placeholder="至少 8 位" /><button type="button" data-toggle-password>显示</button></div>
+              </label>
+              <label class="auth-field">
+                <span>确认密码</span>
+                <div class="auth-password"><input name="confirmPassword" type="password" required autocomplete="new-password" minlength="8" placeholder="再次输入" /><button type="button" data-toggle-password>显示</button></div>
+              </label>
+            </div>
+
+            <div class="human-check">
+              <div class="human-check-head"><span>人类验证</span><small>防止自动注册</small></div>
+              <div class="human-check-row">
+                <strong id="captcha-question">加载中…</strong>
+                <input name="captchaAnswer" type="text" inputmode="numeric" required placeholder="填写答案" autocomplete="off" />
+                <button type="button" class="captcha-refresh" id="captcha-refresh">换一题</button>
+              </div>
+            </div>
+
+            <div id="register-error" class="auth-error" hidden></div>
+            <button class="auth-submit" type="submit"><span>创建账号并进入</span><b>→</b></button>
+          </form>
+        </section>
+
+        <p class="auth-security-note">密码使用 scrypt 加盐哈希保存，不会以明文写入数据文件。</p>
+      </div>
+    </main>
+  </div>
+  <script src="/login.js"></script>
+</body>
+</html>

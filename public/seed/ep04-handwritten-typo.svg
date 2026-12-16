@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<defs><filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="9"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .075"/></feComponentTransfer></filter><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter></defs>
+<rect width="800" height="600" fill="#bab4a8"/><rect x="52" y="38" width="696" height="524" rx="5" fill="#f8f3e8" transform="rotate(-1.2 400 300)"/><rect x="52" y="38" width="696" height="524" fill="url(#paper)" opacity=".9"/>
+<g transform="rotate(-1.2 400 300)" filter="url(#rough)">
+<text x="112" y="142" fill="#243044" font-size="34" font-family="Kaiti SC, STKaiti, serif">第 17 人：</text>
+<text x="112" y="220" fill="#1d2840" font-size="48" font-family="Kaiti SC, STKaiti, serif">不是林予安</text>
+<text x="112" y="306" fill="#243044" font-size="31" font-family="Kaiti SC, STKaiti, serif">我以经不是林予安了。</text>
+<text x="112" y="390" fill="#243044" font-size="31" font-family="Kaiti SC, STKaiti, serif">这个错不要改。</text>
+<ellipse cx="203" cy="295" rx="34" ry="31" fill="none" stroke="#c24747" stroke-width="4" transform="rotate(-8 203 295)"/>
+<text x="270" y="354" fill="#b44444" font-size="20" font-family="Kaiti SC, STKaiti, serif">故意保留</text>
+<text x="112" y="475" fill="#6c6a62" font-size="18" font-family="monospace">3月2日 · 06:22 · 305</text>
+</g>
+</svg>

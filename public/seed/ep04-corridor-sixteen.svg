@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#11171c"/><stop offset="1" stop-color="#030506"/></linearGradient><radialGradient id="glow"><stop stop-color="#56d9df" stop-opacity=".18"/><stop offset="1" stop-color="#56d9df" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="600" fill="url(#bg)"/>
+<path d="M0 0 L180 120 L180 475 L0 600Z" fill="#0a0f13"/><path d="M800 0 L620 120 L620 475 L800 600Z" fill="#090d10"/>
+<path d="M180 120 L620 120 L620 475 L180 475Z" fill="url(#glow)"/>
+<path d="M285 190 L515 190 L515 415 L285 415Z" fill="#090c0f" stroke="#1c272d"/><rect x="360" y="240" width="80" height="36" fill="#11191e" stroke="#2b3b42"/><text x="400" y="264" text-anchor="middle" fill="#72858d" font-size="16" font-family="monospace">305</text>
+<g transform="translate(70 165)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(162 165)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(254 165)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(346 165)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(438 165)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(530 165)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(622 165)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(714 165)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(70 350)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(162 350)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(254 350)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(346 350)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(438 350)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(530 350)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(622 350)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g><g transform="translate(714 350)" opacity="0.92">
+      <ellipse cx="0" cy="-36" rx="18" ry="22" fill="#11171c"/>
+      <path d="M-28 74 L-21 -10 Q0 -28 21 -10 L28 74Z" fill="#0b1014"/>
+      <rect x="-12" y="16" width="24" height="34" rx="3" fill="#163b42" opacity=".85"/>
+      <circle cx="0" cy="31" r="3" fill="#78e6ea"/>
+    </g>
+<rect x="25" y="25" width="270" height="58" rx="8" fill="#080c0f" stroke="#243039"/><circle cx="52" cy="54" r="8" fill="#f06b73"/><text x="72" y="61" fill="#d9e2e6" font-size="22" font-family="monospace">REC · CAM 03</text><text x="760" y="560" text-anchor="end" fill="#82959d" font-size="18" font-family="monospace">05:58:17</text>
+<text x="400" y="548" text-anchor="middle" fill="#aebbc0" font-size="22" font-family="monospace">16 identical identities detected</text>
+</svg>

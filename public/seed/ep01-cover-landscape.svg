@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#071116"/><stop offset=".55" stop-color="#153037"/><stop offset="1" stop-color="#091013"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#f2f0e8"/><stop offset=".75" stop-color="#dfe5df"/><stop offset="1" stop-color="#bfcfcb"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".45" r=".55">
+      <stop stop-color="#e9f5ed" stop-opacity=".5"/><stop offset="1" stop-color="#e9f5ed" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="34"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity=".14" stroke="#a7c8c6" stroke-width="1">
+    <path d="M100 0V900M200 0V900M300 0V900M400 0V900M500 0V900M600 0V900M700 0V900M800 0V900M900 0V900M1000 0V900M1100 0V900M1200 0V900M1300 0V900M1400 0V900M1500 0V900"/>
+    <path d="M0 100H1600M0 200H1600M0 300H1600M0 400H1600M0 500H1600M0 600H1600M0 700H1600M0 800H1600"/>
+  </g>
+  <ellipse cx="1120" cy="430" rx="480" ry="360" fill="url(#glow)" filter="url(#blur)"/>
+  <path d="M780 160h620l35 480H742Z" fill="#10181b" stroke="#718a88" stroke-width="2"/>
+  <path d="M810 190h560l28 420H778Z" fill="url(#screen)"/>
+  <path d="M1010 640h155l45 94H963Z" fill="#1a292d"/>
+  <path d="M900 734h432l72 53H828Z" fill="#0f181b"/>
+  <g opacity=".34" stroke="#607a7b" stroke-width="2">
+    <path d="M870 260h440M850 344h490M860 432h470M870 520h440"/>
+  </g>
+  <path d="M760 560c108-88 218-109 333-65 57 22 96 61 129 110" fill="none" stroke="#e7a64d" stroke-width="4" stroke-dasharray="5 16" stroke-linecap="round"/>
+  <circle cx="760" cy="560" r="9" fill="#e7a64d"/><circle cx="1222" cy="605" r="9" fill="#e7a64d"/>
+  <g transform="translate(1030 328)">
+    <ellipse cx="70" cy="88" rx="92" ry="108" fill="#0d1315"/>
+    <ellipse cx="82" cy="98" rx="40" ry="47" fill="#e7a64d"/>
+    <ellipse cx="95" cy="107" rx="6" ry="15" fill="#11100d"/>
+    <circle cx="101" cy="92" r="5" fill="#fff2cf"/>
+  </g>
+  <text x="132" y="258" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="28" letter-spacing="10" fill="#e2ae65">INFINITE CANVAS</text>
+  <text x="123" y="390" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="105" letter-spacing="13" fill="#f1f2eb">无限画布</text>
+  <line x1="132" y1="444" x2="670" y2="444" stroke="#819895" stroke-width="1"/>
+  <text x="132" y="503" font-family="'Songti SC','STSong',serif" font-size="28" letter-spacing="5" fill="#d7dcd2">一天，一个人的愿望。</text>
+  <text x="132" y="556" font-family="'PingFang SC','Noto Sans SC',sans-serif" font-size="18" letter-spacing="4" fill="#81928d">EPISODE 01 · 画布醒来 · 16:9</text>
+  <g fill="#e8a74d">
+    <circle cx="785" cy="118" r="3"/><circle cx="1436" cy="190" r="4"/><circle cx="1338" cy="753" r="3"/>
+  </g>
+  <path d="M1340 202c-37 30-62 72-74 124" fill="none" stroke="#e8a74d" stroke-width="1.2" stroke-dasharray="3 10" opacity=".65"/>
+  <rect x="0" y="0" width="1600" height="900" fill="none" stroke="#a7c8c6" stroke-opacity=".09" stroke-width="2"/>
+</svg>

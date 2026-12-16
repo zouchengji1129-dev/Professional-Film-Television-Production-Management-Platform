@@ -1,0 +1,25 @@
+# Runtime and user data
+data/
+content/
+附件/
+*.log
+
+# Dependencies and generated artifacts
+node_modules/
+release/
+mac-build/
+windows-build/
+build/*.blockmap
+build/*.zip
+dist/
+out/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Optional third-party web fonts (install only with an appropriate license)
+public/fonts/*.woff2

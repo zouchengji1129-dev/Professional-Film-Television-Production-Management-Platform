@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#101719" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>影视专业制作管理</title>
+  <link rel="stylesheet" href="/styles.css?v=20261214-fix-workbench-overlap" />
+  <link rel="stylesheet" href="/fonts.css?v=20261203-oppo-sans" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#projects" data-view="projects" aria-label="回到项目总览">
+        <span class="brand-mark">∞</span>
+        <span class="brand-copy">
+          <strong>影视专业制作管理</strong>
+          <small>FILM PRODUCTION MANAGEMENT</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="主导航">
+        <button class="nav-item global-only" data-view="projects" data-label="项目总览" aria-label="项目总览" title="项目总览">
+          <span class="nav-icon" data-icon="layers"></span>
+          <span>项目总览</span>
+        </button>
+        <button class="nav-item global-only analytics-nav" data-view="global-data" data-label="全局数据看板" aria-label="全局数据看板" title="全局数据看板" hidden>
+          <span class="nav-icon" data-icon="grid"></span>
+          <span>全局数据看板</span>
+        </button>
+        <button class="nav-item global-only role-portal-nav" data-view="technology-projects" data-portal-role="technology" data-label="技术项目" aria-label="技术项目" title="技术项目" hidden>
+          <span class="nav-icon" data-icon="monitor"></span>
+          <span>技术项目</span>
+        </button>
+        <button class="nav-item global-only role-portal-nav" data-view="operations-projects" data-portal-role="operations" data-label="运营项目组" aria-label="运营项目组" title="运营项目组" hidden>
+          <span class="nav-icon" data-icon="grid"></span>
+          <span>运营项目组</span>
+        </button>
+        <button class="nav-item global-only" data-view="invitations" data-label="协作邀请" aria-label="协作邀请" title="协作邀请">
+          <span class="nav-icon" data-icon="mail"></span>
+          <span>协作邀请</span>
+          <span id="invitation-nav-badge" class="nav-badge" hidden>0</span>
+        </button>
+        <button class="nav-item global-only" data-view="hot-topics" data-label="热点选题" aria-label="热点选题" title="热点选题">
+          <span class="nav-icon" data-icon="flame"></span>
+          <span>热点选题</span>
+        </button>
+        <button id="user-management-nav" class="nav-item global-only" data-view="user-management" data-label="用户管理" aria-label="用户管理" title="用户管理" hidden>
+          <span class="nav-icon" data-icon="shield"></span>
+          <span>用户管理</span>
+        </button>
+        <button class="nav-item global-only" data-view="prompt-library" data-label="风格提示词库" aria-label="风格提示词库" title="风格提示词库">
+          <span class="nav-icon" data-icon="prompt"></span>
+          <span>风格提示词库</span>
+        </button>
+        <button class="nav-item global-only" data-view="skill-library" data-label="影视 Skill 库" aria-label="影视 Skill 库" title="影视 Skill 库">
+          <span class="nav-icon" data-icon="book"></span>
+          <span>影视 Skill 库</span>
+        </button>
+        <button class="nav-item global-only" data-view="color-library" data-label="影视色调影调" aria-label="影视色调影调" title="影视色调影调">
+          <span class="nav-icon" data-icon="palette"></span>
+          <span>影视色调影调</span>
+        </button>
+
+        <div id="project-nav-group" class="project-nav-group" hidden>
+          <div class="nav-divider">
+            <span id="nav-project-name">当前项目</span>
+          </div>
+          <button class="nav-item nav-production-only" data-view="dashboard" data-label="项目工作台" aria-label="项目工作台" title="项目工作台">
+            <span class="nav-icon" data-icon="grid"></span>
+            <span>项目工作台</span>
+          </button>
+          <button class="nav-item nav-production-only" data-view="episodes" data-label="剧集内容" aria-label="剧集内容" title="剧集内容">
+            <span class="nav-icon" data-icon="film"></span>
+            <span>剧集内容</span>
+          </button>
+          <button class="nav-item nav-production-only" data-view="chat-fast" data-label="聊天恐怖快制" aria-label="聊天恐怖快制" title="聊天恐怖快制">
+            <span class="nav-icon" data-icon="chat"></span>
+            <span>聊天快制</span>
+          </button>
+          <button class="nav-item nav-production-only" data-view="draw-assets" data-label="抽卡素材库" aria-label="抽卡素材库" title="抽卡素材库">
+            <span class="nav-icon" data-icon="spark"></span>
+            <span>抽卡素材库</span>
+          </button>
+          <button class="nav-item nav-production-only" data-view="storyboard" data-label="故事板" aria-label="故事板" title="故事板" data-live-ai-only hidden>
+            <span class="nav-icon" data-icon="image"></span>
+            <span>故事板</span>
+          </button>
+          <button class="nav-item nav-production-only" data-view="feedback-table" data-label="修改意见反馈表" aria-label="修改意见反馈表" title="修改意见反馈表" data-live-ai-only hidden>
+            <span class="nav-icon" data-icon="edit"></span>
+            <span>修改意见反馈表</span>
+          </button>
+          <button class="nav-item nav-production-only" data-view="final-films" data-label="成片数据库" aria-label="成片数据库" title="成片数据库">
+            <span class="nav-icon" data-icon="film"></span>
+            <span>成片数据库</span>
+          </button>
+          <button class="nav-item nav-tech-only" data-view="tech-dashboard" data-label="技术总览" aria-label="技术总览" title="技术总览" hidden>
+            <span class="nav-icon" data-icon="monitor"></span>
+            <span>技术总览</span>
+          </button>
+          <button class="nav-item nav-tech-only" data-view="tech-services" data-label="模型与服务" aria-label="模型与服务" title="模型与服务" hidden>
+            <span class="nav-icon" data-icon="spark"></span>
+            <span>模型与服务</span>
+          </button>
+          <button class="nav-item nav-tech-only" data-view="tech-pipelines" data-label="生产流水线" aria-label="生产流水线" title="生产流水线" hidden>
+            <span class="nav-icon" data-icon="layers"></span>
+            <span>生产流水线</span>
+          </button>
+          <button class="nav-item nav-tech-only" data-view="tech-operations" data-label="任务与算力" aria-label="任务与算力" title="任务与算力" hidden>
+            <span class="nav-icon" data-icon="grid"></span>
+            <span>任务与算力</span>
+          </button>
+          <button class="nav-item nav-tech-only" data-view="tech-security" data-label="安全与合规" aria-label="安全与合规" title="安全与合规" hidden>
+            <span class="nav-icon" data-icon="shield"></span>
+            <span>安全与合规</span>
+          </button>
+          <button class="nav-item nav-tech-only" data-view="tech-delivery" data-label="交付与验收" aria-label="交付与验收" title="交付与验收" hidden>
+            <span class="nav-icon" data-icon="check"></span>
+            <span>交付与验收</span>
+          </button>
+          <button class="nav-item nav-ops-only" data-view="ops-dashboard" data-label="运营总览" aria-label="运营总览" title="运营总览" hidden>
+            <span class="nav-icon" data-icon="grid"></span>
+            <span>运营总览</span>
+          </button>
+          <button class="nav-item nav-ops-only" data-view="ops-management" data-label="项目经营与排期" aria-label="项目经营与排期" title="项目经营与排期" hidden>
+            <span class="nav-icon" data-icon="calendar"></span>
+            <span>项目经营与排期</span>
+          </button>
+          <button class="nav-item nav-ops-only" data-view="ops-content" data-label="内容运营与发布" aria-label="内容运营与发布" title="内容运营与发布" hidden>
+            <span class="nav-icon" data-icon="calendar"></span>
+            <span>内容运营与发布</span>
+          </button>
+          <button class="nav-item nav-ops-only" data-view="ops-growth" data-label="用户与社群运营" aria-label="用户与社群运营" title="用户与社群运营" hidden>
+            <span class="nav-icon" data-icon="users"></span>
+            <span>用户与社群运营</span>
+          </button>
+          <button class="nav-item nav-ops-only" data-view="ops-data" data-label="数据与增长复盘" aria-label="数据与增长复盘" title="数据与增长复盘" hidden>
+            <span class="nav-icon" data-icon="flame"></span>
+            <span>数据与增长复盘</span>
+          </button>
+          <button class="nav-item nav-ops-only" data-view="ops-delivery" data-label="交付与协作" aria-label="交付与协作" title="交付与协作" hidden>
+            <span class="nav-icon" data-icon="check"></span>
+            <span>交付与协作</span>
+          </button>
+          <button class="nav-item" data-view="project-schedule" data-label="项目排期" aria-label="项目排期" title="项目排期">
+            <span class="nav-icon" data-icon="calendar"></span>
+            <span>项目排期</span>
+          </button>
+          <button class="nav-item" data-view="project-team" data-label="项目团队" aria-label="项目团队" title="项目团队">
+            <span class="nav-icon" data-icon="users"></span>
+            <span>项目团队</span>
+          </button>
+          <button class="nav-item" data-view="project-data" data-label="项目数据看板" aria-label="项目数据看板" title="项目数据看板" hidden>
+            <span class="nav-icon" data-icon="grid"></span>
+            <span>项目数据看板</span>
+          </button>
+          <button class="nav-item nav-production-only" data-view="characters" data-label="人物档案" aria-label="人物档案" title="人物档案">
+            <span class="nav-icon" data-icon="users"></span>
+            <span>人物档案</span>
+          </button>
+          <button class="nav-item nav-production-only" data-view="assets" data-label="图片资产库" aria-label="图片资产库" title="图片资产库">
+            <span class="nav-icon" data-icon="image"></span>
+            <span>图片资产库</span>
+          </button>
+          <button class="nav-item nav-production-only" data-view="project-prompts" data-label="项目固定提示词" aria-label="项目固定提示词" title="项目固定提示词">
+            <span class="nav-icon" data-icon="prompt"></span>
+            <span>固定提示词</span>
+          </button>
+          <button class="nav-item nav-production-only" data-view="world" data-label="世界设定" aria-label="世界设定" title="世界设定">
+            <span class="nav-icon" data-icon="globe"></span>
+            <span>世界设定</span>
+          </button>
+        </div>
+      </nav>
+
+      <div class="sidebar-note">
+        <div class="sidebar-note-head">
+          <span class="pulse-dot"></span>
+          本地 / 局域网运行
+        </div>
+        <p>所有项目、文字和图片都保存在这台电脑上。</p>
+        <button class="text-button light" data-action="backup" data-znee-only="backup" hidden>
+          <span data-icon="download"></span>
+          导出完整备份
+        </button>
+      </div>
+
+      <div class="sidebar-footer">
+        <span>ZNEE STUDIO</span>
+        <span>v2.0</span>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div id="breadcrumbs" class="breadcrumbs">
+          <strong>项目总览</strong>
+        </div>
+        <div class="topbar-actions">
+          <span class="save-state">
+            <span class="save-dot"></span>
+            数据写入本地
+          </span>
+          <span class="device-mode" id="device-mode" title="浏览器设备模式">
+            <span data-icon="monitor"></span>
+            <span id="device-mode-label">电脑模式</span>
+          </span>
+          <button id="top-notifications" class="icon-button topbar-notifications" type="button" data-action="notifications-menu" title="制作提醒" aria-label="制作提醒" aria-haspopup="dialog" aria-expanded="false">
+            <span data-icon="bell"></span>
+            <span id="top-notification-badge" class="topbar-notification-badge" hidden>0</span>
+          </button>
+          <button class="current-user" id="current-user" type="button" data-action="account-menu" title="账号设置" aria-haspopup="menu" aria-expanded="false">
+            <span class="current-user-avatar" id="current-user-avatar">U</span>
+            <span class="current-user-copy"><small>当前用户</small><strong id="current-user-name">未登录</strong></span>
+          </button>
+          <button class="icon-button" data-action="logout" title="退出登录" aria-label="退出登录">
+            <span data-icon="logout"></span>
+          </button>
+          <button id="top-invitations" class="icon-button topbar-invitations" data-view="invitations" title="协作邀请" aria-label="协作邀请" hidden>
+            <span data-icon="mail"></span>
+            <span id="top-invitation-badge" class="topbar-invitation-badge" hidden>0</span>
+          </button>
+          <button class="button button-ghost compact" data-action="backup" data-znee-only="backup" hidden>
+            <span data-icon="download"></span>
+            <span class="desktop-only">备份</span>
+          </button>
+          <button id="top-new-project" class="button button-primary compact" data-action="new-project" hidden>
+            <span data-icon="plus"></span>
+            新建项目
+          </button>
+          <button id="top-new-episode" class="button button-primary compact" data-action="new-episode" hidden>
+            <span data-icon="plus"></span>
+            新建剧集
+          </button>
+        </div>
+      </header>
+
+      <main id="view-root" class="view-root" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <script src="/app.js?v=20261214-fix-workbench-overlap"></script>
+</body>
+</html>

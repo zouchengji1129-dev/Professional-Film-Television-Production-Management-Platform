@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+<defs><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="5"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .06"/></feComponentTransfer></filter><filter id="r"><feTurbulence type="fractalNoise" baseFrequency=".015" numOctaves="2" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2"/></filter></defs>
+<rect width="800" height="600" fill="#8d8578"/><rect x="55" y="35" width="690" height="530" rx="4" fill="#f7f1e4" transform="rotate(1.2 400 300)"/><rect x="55" y="35" width="690" height="530" fill="url(#n)" transform="rotate(1.2 400 300)"/>
+<g filter="url(#r)" transform="rotate(1.2 400 300)" font-family="Kaiti SC, STKaiti, serif" fill="#263248">
+<text x="112" y="130" font-size="28">高三七班 · 留校名单</text><path d="M112 150H670" stroke="#6d6b63"/>
+<text x="112" y="222" font-size="38">应到：十六人</text><text x="112" y="292" font-size="38">实到：四人</text>
+<text x="112" y="382" font-size="29">林予安　许北　陈放　苏晚</text>
+<text x="112" y="452" font-size="25" fill="#b14545">其余十二人：待确认</text>
+<text x="112" y="508" font-size="18" fill="#706d65">3月2日 06:39 · 305寝室</text>
+</g></svg>

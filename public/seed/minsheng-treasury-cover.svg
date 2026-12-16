@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="天庭财资云仙府济世录项目封面">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060b12"/><stop offset=".5" stop-color="#0d1c2b"/><stop offset="1" stop-color="#05070b"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#3b9cc8" stop-opacity=".42"/><stop offset="1" stop-color="#05101a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="jade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5f1dd"/><stop offset=".5" stop-color="#bcdbd3"/><stop offset="1" stop-color="#5f9ca3"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5d22" stop-opacity="0"/><stop offset=".5" stop-color="#f2c46e"/><stop offset="1" stop-color="#8a5d22" stop-opacity="0"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <ellipse cx="800" cy="430" rx="560" ry="380" fill="url(#halo)"/>
+  <g opacity=".45" fill="none" stroke="#afc5c9" stroke-width="2">
+    <path d="M0 720c180-90 290 40 470-40s320 55 480-25 360 40 650-60"/>
+    <path d="M0 780c240-100 390 60 620-40s430 50 660-30 270 10 320-20"/>
+    <path d="M0 820c300-80 450 50 700-15s440 35 900-45"/>
+  </g>
+  <g opacity=".3" stroke="#7fb2c6" fill="none">
+    <rect x="1170" y="130" width="280" height="170" rx="18"/>
+    <rect x="1210" y="182" width="200" height="12" rx="6" fill="#4ab1d8" stroke="none"/>
+    <rect x="1210" y="212" width="150" height="8" rx="4" fill="#77c5df" stroke="none"/>
+    <path d="M1210 270l70-35 55 20 80-45"/>
+  </g>
+  <g transform="translate(800 420)">
+    <circle r="220" fill="#3e99bf" opacity=".16" filter="url(#glow)"/>
+    <path d="M0-180 78-135 180 0 78 135 0 180-78 135-180 0-78-135Z" fill="url(#jade)" stroke="#f4d99f" stroke-width="7"/>
+    <path d="M0-140 56-105 140 0 56 105 0 140-56 105-140 0-56-105Z" fill="none" stroke="#245f6a" stroke-width="4" opacity=".65"/>
+    <text x="0" y="-8" text-anchor="middle" fill="#163d46" font-family="STKaiti, Songti SC, serif" font-size="70" font-weight="700">财资云</text>
+    <text x="0" y="58" text-anchor="middle" fill="#315d64" font-family="Arial, sans-serif" font-size="22" letter-spacing="8">TREASURY CLOUD</text>
+  </g>
+  <path d="M180 540H1420" stroke="url(#gold)" stroke-width="5"/>
+  <path d="M300 610C540 520 610 530 800 600s380 80 500-10" fill="none" stroke="#f0c36d" stroke-width="5" opacity=".85"/>
+  <g fill="#dce8e7" font-family="PingFang SC, Arial, sans-serif">
+    <text x="80" y="92" font-size="24" letter-spacing="8" fill="#77c5df">3D · GUOFENG · AI ANIMATION</text>
+    <text x="80" y="780" font-size="64" font-weight="700">天庭财资云·仙府济世录</text>
+    <text x="82" y="832" font-size="23" fill="#8da8ad" letter-spacing="3">2分13秒｜14镜｜神话叙事 × 金融科技</text>
+    <text x="1340" y="832" text-anchor="end" font-size="19" fill="#d8b978" letter-spacing="2">看得见 · 管得住 · 调得动</text>
+  </g>
+</svg>

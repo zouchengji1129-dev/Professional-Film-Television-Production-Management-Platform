@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8b44b"/><stop offset=".55" stop-color="#b94e2f"/><stop offset="1" stop-color="#281716"/></linearGradient>
+    <linearGradient id="street" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#4a2620"/><stop offset=".5" stop-color="#a24a2b"/><stop offset="1" stop-color="#301b19"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#fff0a8" stop-opacity=".9"/><stop offset="1" stop-color="#fff0a8" stop-opacity="0"/></radialGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="10" flood-opacity=".45"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1250" cy="150" r="320" fill="url(#sun)"/>
+  <path d="M0 520 L230 355 L430 520 L630 340 L860 520 L1120 320 L1370 520 L1600 380 V900 H0Z" fill="#2d1c1a" opacity=".72"/>
+  <g fill="#1c1414" opacity=".9">
+    <rect x="70" y="300" width="230" height="400"/><rect x="360" y="245" width="260" height="455"/><rect x="690" y="320" width="215" height="380"/><rect x="965" y="235" width="275" height="465"/><rect x="1300" y="310" width="235" height="390"/>
+  </g>
+  <g fill="#f1c95b" opacity=".8">
+    <rect x="95" y="350" width="50" height="62"/><rect x="180" y="350" width="50" height="62"/><rect x="390" y="300" width="55" height="70"/><rect x="500" y="300" width="55" height="70"/><rect x="720" y="370" width="50" height="60"/><rect x="1000" y="285" width="52" height="68"/><rect x="1100" y="285" width="52" height="68"/><rect x="1340" y="355" width="52" height="60"/><rect x="1440" y="355" width="52" height="60"/>
+  </g>
+  <rect y="680" width="1600" height="220" fill="url(#street)"/>
+  <path d="M0 760 Q260 710 500 760 T1020 755 T1600 770" fill="none" stroke="#e8bf64" stroke-width="7" opacity=".2"/>
+  <g transform="translate(1175 430)" filter="url(#shadow)">
+    <ellipse cx="0" cy="90" rx="110" ry="38" fill="#111" opacity=".35"/>
+    <path d="M-85 130 Q-55 -5 20 -30 Q105 -10 115 130Z" fill="#f3e9ce"/>
+    <circle cx="22" cy="-54" r="62" fill="#f3e9ce"/>
+    <path d="M-8 -116 Q8 -166 48 -118 Q42 -88 8 -96Z" fill="#d94637"/>
+    <path d="M50 -106 Q88 -150 94 -92 Q82 -64 54 -82Z" fill="#d94637"/>
+    <path d="M82 -54 Q130 -45 84 -18 Q66 -30 68 -44Z" fill="#e7bb43"/>
+    <circle cx="50" cy="-72" r="8" fill="#1a1614"/><circle cx="51" cy="-73" r="2.5" fill="#fff"/>
+    <path d="M-58 22 Q23 64 90 18" fill="none" stroke="#d94637" stroke-width="15" stroke-linecap="round"/>
+    <path d="M-27 26 L-60 72 L-10 58Z" fill="#d94637"/>
+    <path d="M56 -20 Q92 54 126 20 Q98 -7 82 -28Z" fill="#f7f1de"/>
+  </g>
+  <g opacity=".55" fill="#111">
+    <g transform="translate(210 505)"><circle cy="-38" r="24"/><path d="M-35 150 L-22 -8 Q0 -28 22 -8 L35 150Z"/><rect x="-15" y="15" width="30" height="42" rx="3" fill="#324b54"/></g>
+    <g transform="translate(330 545)"><circle cy="-34" r="21"/><path d="M-31 145 L-20 -7 Q0 -25 20 -7 L31 145Z"/><rect x="-14" y="16" width="28" height="38" rx="3" fill="#324b54"/></g>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M1000 150 A92 92 0 1 0 1000 318 A92 92 0 1 0 1000 150Z" fill="none" stroke="#f5d16b" stroke-width="20" opacity=".9"/>
+    <path d="M1065 287 L1145 390" stroke="#f5d16b" stroke-width="30" stroke-linecap="round"/>
+  </g>
+  <text x="88" y="125" fill="#f8e7bd" font-size="38" font-family="PingFang SC, Microsoft YaHei, sans-serif" letter-spacing="8">银华基金 · 港股消费 ETF 品牌短片</text>
+  <text x="84" y="220" fill="#241513" font-size="54" font-weight="700" font-family="PingFang SC, Microsoft YaHei, sans-serif">基金侦探社</text>
+  <text x="80" y="430" fill="#fff6dc" font-size="172" font-weight="900" font-family="PingFang SC, Microsoft YaHei, sans-serif" stroke="#4c2219" stroke-width="12" paint-order="stroke" letter-spacing="10">追鸡行动</text>
+  <rect x="88" y="480" width="560" height="8" rx="4" fill="#f3cb65"/>
+  <text x="90" y="540" fill="#f6dc9e" font-size="34" font-family="PingFang SC, Microsoft YaHei, sans-serif">金鸡街开市前，顶流吉祥物被劫走了。</text>
+  <g transform="translate(92 760)"><rect width="500" height="72" rx="36" fill="#f1c75e"/><text x="250" y="48" text-anchor="middle" fill="#341c17" font-size="30" font-weight="700" font-family="PingFang SC, Microsoft YaHei, sans-serif">港股消费，藏着多少真功夫？</text></g>
+  <text x="1520" y="850" text-anchor="end" fill="#e8c77b" font-size="24" font-family="PingFang SC, Microsoft YaHei, sans-serif">4 MIN · BRAND FILM</text>
+</svg>

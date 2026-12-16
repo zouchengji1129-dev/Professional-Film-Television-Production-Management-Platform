@@ -1,0 +1,26 @@
+{
+  "name": "infinite-canvas-studio",
+  "version": "1.0.66",
+  "private": true,
+  "description": "影视专业制作管理 · 多项目短剧制作管理台",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check desktop/main.js && node --check lib/auth.js && node --check lib/hot-topics.js && node --check lib/project-schedule.js && node --check lib/simple-xlsx.js && node --check lib/streaming-zip.js && node --check public/app.js && node --check public/login.js && node --check scripts/build-windows.js && node --check scripts/build-mac.js && node --check scripts/group-permissions-test.js && node --check scripts/group-ui-smoke.js && node --check scripts/auth-ui-smoke.js && node --check scripts/reset-admin-password.js && node --check scripts/script-import-test.js && node --check scripts/upload-dragdrop-test.js && node --check scripts/character-gallery-test.js && node --check scripts/draw-assets-test.js && node --check scripts/final-films-test.js && node --check scripts/schedule-stage-display-test.js && node --check scripts/assets-account-test.js && node --check scripts/final-batch-psb-test.js && node --check scripts/episode-cover-sync-test.js && node --check scripts/live-ai-workflow-test.js && node --check scripts/live-ai-feedback-test.js && node --check scripts/live-ai-project-summary-test.js && node --check scripts/live-ai-notification-test.js",
+    "test:group": "node scripts/group-permissions-test.js",
+    "test:group-ui": "node scripts/group-ui-smoke.js",
+    "desktop": "electron .",
+    "build:win": "node scripts/build-windows.js",
+    "build:mac": "node scripts/build-mac.js",
+    "test:live-ai-notification": "node scripts/live-ai-notification-test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "javascript-obfuscator": "^5.10.1"
+  },
+  "main": "desktop/main.js"
+}
