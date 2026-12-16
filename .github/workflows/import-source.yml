@@ -1,10 +1,10 @@
+
 name: Import source bundle
 
 on:
   push:
     paths:
-      - .github/workflows/import-source.yml
-      - project-source.zip
+      - project-source-v2.zip
   workflow_dispatch:
 
 permissions:
@@ -20,14 +20,13 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [[ ! -f project-source.zip ]]; then
-            echo "Source bundle has already been imported."
+          if [[ ! -f project-source-v2.zip ]]; then
+            echo "No pending source bundle."
             exit 0
           fi
-          unzip -oq project-source.zip -d .
-          rm -f project-source.zip
+          unzip -oq project-source-v2.zip -d .
+          rm -f project-source.zip project-source-v2.zip
           chmod +x ./*.command scripts/*.sh
-          rm -f .github/workflows/import-source.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
