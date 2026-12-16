@@ -1,0 +1,39 @@
+name: Import source bundle
+
+on:
+  push:
+    paths:
+      - .github/workflows/import-source.yml
+      - project-source.zip
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-source:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! -f project-source.zip ]]; then
+            echo "Source bundle has already been imported."
+            exit 0
+          fi
+          unzip -oq project-source.zip -d .
+          rm -f project-source.zip
+          chmod +x ./*.command scripts/*.sh
+          rm -f .github/workflows/import-source.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No source changes to commit."
+            exit 0
+          fi
+          git commit -m "feat: publish professional film production studio"
+          git push
